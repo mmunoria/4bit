@@ -1,0 +1,30 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : 4_1_MUX_Schematic.rep
+ERC Summary File         : /home/campus15/mmunoria/Group2_VLSI_EE5900/AND3/pegasus_LVS/4_1_MUX_Schematic.sum
+LVS Comparison Report    : 4_1_MUX_Schematic.rep.cls
+Layout Name              : /home/campus15/mmunoria/Group2_VLSI_EE5900/AND3/pegasus_LVS/4_1_MUX_Schematic.gds.gz ("4_1_MUX_Schematic")
+User Name                : mmunoria
+Creation Time            : Sun Dec  7 15:12:37 2025
+Current directory        : /home/campus15/mmunoria/Group2_VLSI_EE5900/AND3/pegasus_LVS
+Pegasus Version          : 23.14-s006 Thu Jan 25 18:41:38 PST 2024
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+
+Warnings and errors of connectivity for cell "4_1_MUX_Schematic"
+----------------------------------------------------------------
+
+[WARN] Stamping conflict in SCONNECT(Multiple source nets stamp one target net)
+       Use lvs_softchk or lvs_report_opt S statement to get detailed information.
